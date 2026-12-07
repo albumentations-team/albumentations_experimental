@@ -3,7 +3,7 @@
 ![CI](https://github.com/albumentations-team/albumentations_experimental/workflows/CI/badge.svg)
 
 
-The Albumentations Experimental library provides experimental and cutting edge augmentation techniques on top [Albumentations](https://github.com/albumentations-team/albumentations).
+The Albumentations Experimental library provides experimental and cutting edge augmentation techniques on top [Albumentations](https://albumentations.ai).
 
 ## Why a separate library
 
